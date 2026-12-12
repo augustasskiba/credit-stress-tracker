@@ -20,3 +20,4 @@ run_id,run_ts,mode,asof,composite_level,composite_name,n_red,n_amber,n_stale,err
 2026-12-09-daily-070821,2026-12-09T07:08:21Z,daily,2026-12-09,1,Contained grind,1,0,0,
 2026-12-10-daily-070749,2026-12-10T07:07:49Z,daily,2026-12-10,1,Contained grind,1,0,0,
 2026-12-11-daily-071244,2026-12-11T07:12:44Z,daily,2026-12-11,1,Contained grind,1,1,0,
+2026-12-12-daily-071246,2026-12-12T07:12:46Z,daily,2026-12-12,1,Contained grind,1,0,0,
